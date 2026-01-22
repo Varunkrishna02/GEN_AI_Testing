@@ -1,0 +1,139 @@
+{
+  "info": {
+    "_postman_id": "5c98626a-70fb-4a16-a6d3-f7f460653ed2",
+    "name": "Week2_Assignment",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "20875491",
+    "_collection_link": "https://go.postman.co/collection/20875491-5c98626a-70fb-4a16-a6d3-f7f460653ed2?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "S09 - TextFromImage-Url",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"model\": \"meta-llama/llama-4-scout-17b-16e-instruct\",\n  \"messages\": [\n    {\n      \"role\": \"user\",\n      \"content\": [\n        {\n          \"type\": \"text\",\n          \"text\": \"This is a image. Extract and return only the text exactly as shown, preserving case.\"\n        },\n        {\n          \"type\": \"image_url\",\n          \"image_url\": {\n            \"url\": \"https://shifu.hotstarext.com/SOURCE/VOD/cd-2025-08-29/PKLEveryday_Web-025dd6fe-6750-407c-a170-826fd089bed0.jpg\"\n          }\n        }\n      ]\n    }\n  ]\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://api.groq.com/openai/v1/chat/completions",
+          "protocol": "https",
+          "host": [
+            "api",
+            "groq",
+            "com"
+          ],
+          "path": [
+            "openai",
+            "v1",
+            "chat",
+            "completions"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "S17 - DOM to Selenium Code",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n    \"messages\": [\n        {\n            \"role\": \"user\",\n            \"content\": \"Extract the below given DOM :<input class=\\\"input r4 wide mb16 mt8 username\\\" type=\\\"email\\\" value=\\\"\\\" name=\\\"username\\\" id=\\\"username\\\" aria-describedby=\\\"error\\\" style=\\\"display: block;\\\"> <input class=\\\"input r4 wide mb16 mt8 password\\\" type=\\\"password\\\" id=\\\"password\\\" name=\\\"pw\\\" aria-describedby=\\\"error\\\" onkeypress=\\\"checkCaps(event)\\\" autocomplete=\\\"off\\\"> <input class=\\\"button r4 wide primary\\\" type=\\\"submit\\\" id=\\\"Login\\\" name=\\\"Login\\\" value=\\\"Log In\\\">and provide me the selenium java code. Instructions: Do not use ID if the value has number in it. Provide only java code and no explanations needed\"\n            // When we are giving DOM in Request, we need to give in single String format\n            // Prompt - Create all in a single string format.. Im using for DOM to selenium code converter api.. Do it for API REQUEST\n\n\n        }\n    ],\n    \"model\": \"openai/gpt-oss-120b\",\n    \"temperature\": 0.1,\n    \"include_reasoning\": true\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://api.groq.com/openai/v1/chat/completions",
+          "protocol": "https",
+          "host": [
+            "api",
+            "groq",
+            "com"
+          ],
+          "path": [
+            "openai",
+            "v1",
+            "chat",
+            "completions"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "S21 - MultiLingual_moonshotai Model_kimi",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"model\": \"moonshotai/kimi-k2-instruct-0905\",\n  \"messages\": [\n    {\n      \"role\": \"system\",\n      \"content\": \"You are a professional translator.\"\n    },\n    {\n      \"role\": \"user\",\n      \"content\": \"Translate the following test instructions into Japanese and Telugu: 'Open the application, enter the credentials, and click on the login button.'\"\n    }\n  ],\n  \"temperature\": 0.3\n}\n",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://api.groq.com/openai/v1/chat/completions",
+          "protocol": "https",
+          "host": [
+            "api",
+            "groq",
+            "com"
+          ],
+          "path": [
+            "openai",
+            "v1",
+            "chat",
+            "completions"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "S21 - MultiLingual_moonshotai Model_openai/gpt-oss-120b",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"model\": \"openai/gpt-oss-120b\",\n  \"messages\": [\n    {\n      \"role\": \"system\",\n      \"content\": \"You are a professional translator.\"\n    },\n    {\n      \"role\": \"user\",\n      \"content\": \"Translate the following test instructions into Japanese and Telugu: 'Open the application, enter the credentials, and click on the login button.'\"\n    }\n  ],\n  \"temperature\": 0.3\n}\n",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://api.groq.com/openai/v1/chat/completions",
+          "protocol": "https",
+          "host": [
+            "api",
+            "groq",
+            "com"
+          ],
+          "path": [
+            "openai",
+            "v1",
+            "chat",
+            "completions"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
